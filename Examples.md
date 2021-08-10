@@ -1,4 +1,3 @@
 
-[download](STM32CubeProjectsList.html)
+[go](list_of_examples.pdf)
 
-<a href="STM32CubeProjectsList.html" download="STM32CubeProjectsList.html">download this</a>
