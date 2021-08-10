@@ -1,1 +1,1 @@
-[README](https://github.com/MarekBykowski/landing-teams-working-arm-arm-reference-platforms-manifest/blob/master/README.md)
+[list of examples available](https://github.com/MarekBykowski/STM32CubeWB-1/blob/master/Projects/STM32CubeProjectsList.html)
