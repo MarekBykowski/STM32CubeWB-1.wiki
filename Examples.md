@@ -1,2 +1,4 @@
 
-[download](https://github.com/MarekBykowski/STM32CubeWB-1/blob/master/Projects/STM32CubeProjectsList.html)
+[download](STM32CubeProjectsList.html)
+
+<a href="files/file.csv" download="file.csv">download this</a>
