@@ -1,3 +1,2 @@
-
-[go](list_of_examples.pdf)
+list_of_examples.pdf
 
