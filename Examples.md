@@ -13,6 +13,6 @@ Examples can be run from within IAR EWARM, MDK-ARM, and STM32CubeIDE. My choice 
 
 * HAL and BSP
   * [GPIO](https://github.com/MarekBykowski/STM32CubeWB-1/tree/master/Projects/P-NUCLEO-WB55.Nucleo/Examples/GPIO/GPIO_EXTI)
-* RTOS ([CMSIS-RTOS v1](https://arm-software.github.io/CMSIS_5/RTOS2/html/index.html))
+* RTOS (FreeRTOS with [CMSIS-RTOS v1](https://arm-software.github.io/CMSIS_5/RTOS2/html/index.html))
   * [RTOS threat creation](https://github.com/MarekBykowski/STM32CubeWB-1/tree/master/Projects/P-NUCLEO-WB55.Nucleo/Applications/FreeRTOS/FreeRTOS_ThreadCreation)
   
