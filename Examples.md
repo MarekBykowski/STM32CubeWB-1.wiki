@@ -12,6 +12,6 @@
 
 * HAL and BSP
   * [GPIO](https://github.com/MarekBykowski/STM32CubeWB-1/tree/master/Projects/P-NUCLEO-WB55.Nucleo/Examples/GPIO/GPIO_EXTI)
-* RTOS (CMSIS-RTOS v1)
+* RTOS ([CMSIS-RTOS v1](https://arm-software.github.io/CMSIS_5/RTOS2/html/index.html))
   * [RTOS threat creation](https://github.com/MarekBykowski/STM32CubeWB-1/tree/master/Projects/P-NUCLEO-WB55.Nucleo/Applications/FreeRTOS/FreeRTOS_ThreadCreation)
   
