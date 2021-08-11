@@ -16,5 +16,5 @@ For STM32CubeIDE RTOS is FreeRTOS Kernel V10.3.1 with [CMSIS-RTOS v1](https://ar
 * HAL and BSP
   * [GPIO](https://github.com/MarekBykowski/STM32CubeWB-1/tree/master/Projects/P-NUCLEO-WB55.Nucleo/Examples/GPIO/GPIO_EXTI)
 * FreeRTOS
-  * [threat creation](https://github.com/MarekBykowski/STM32CubeWB-1/tree/master/Projects/P-NUCLEO-WB55.Nucleo/Applications/FreeRTOS/FreeRTOS_ThreadCreation)
+  * [thread creation](https://github.com/MarekBykowski/STM32CubeWB-1/tree/master/Projects/P-NUCLEO-WB55.Nucleo/Applications/FreeRTOS/FreeRTOS_ThreadCreation)
   
