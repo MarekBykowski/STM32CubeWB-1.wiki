@@ -2,4 +2,4 @@
 
 * go to [P-NUCLEO-WB55](https://www.st.com/en/evaluation-tools/p-nucleo-wb55.html)
 * click on STM32CubeWB and scroll down to "get software"  
-* down there there are 2x zip archives (STM32CubeWB and patch patching the CubeWB) and a github repo for it (forked what you are on now)  
+* down there there are 2x zip archives (STM32CubeWB and a patch patching it) and a link to a github repo for it (forked here)  
