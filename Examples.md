@@ -1,10 +1,17 @@
 [**HOME**](Home) » Examples
 
-[List of exmples](list_of_examples.pdf)
+## SW layers
 
-Examples run to date:
+[[sw_layers.png|align=center]] 
+
+## List of Examples
+
+[here](list_of_examples.pdf)
+
+## Examples exercised to now
+
 * HAL and BSP
   * [GPIO](https://github.com/MarekBykowski/STM32CubeWB-1/tree/master/Projects/P-NUCLEO-WB55.Nucleo/Examples/GPIO/GPIO_EXTI)
-* RTOS
+* RTOS ([CMSIS-RTOS v1](https://arm-software.github.io/CMSIS_5/RTOS2/html/index.html))
   * [RTOS threat creation](https://github.com/MarekBykowski/STM32CubeWB-1/tree/master/Projects/P-NUCLEO-WB55.Nucleo/Applications/FreeRTOS/FreeRTOS_ThreadCreation)
   
