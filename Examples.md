@@ -6,7 +6,8 @@
 
 ## List of Examples
 
-[here](list_of_examples.pdf)
+[here](list_of_examples.pdf)  
+Examples can be run in IAR EWARM, MDK-ARM, and STM32CubeIDE. My choice was for STM32CubeIDE.
 
 ## Examples exercised to now
 
