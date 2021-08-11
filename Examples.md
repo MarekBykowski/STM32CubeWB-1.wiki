@@ -1,4 +1,4 @@
-[**HOME**](Home) » How to get all the SW
+[**HOME**](Home) » Examples
 
 [list of examples](list_of_examples.pdf)
 
