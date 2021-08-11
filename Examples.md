@@ -1,6 +1,6 @@
 [**HOME**](Home) » Examples
 
-[List of exmples](list_of_examples.pdf)
+[List of examples](list_of_examples.pdf)
 
 [[sw_layers.png|align=center]] 
 
