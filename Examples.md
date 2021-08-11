@@ -11,7 +11,7 @@ Examples can be run from within IAR EWARM, MDK-ARM, and STM32CubeIDE. My choice 
 
 ## Examples exercised to now
 
-For STM32CubeIDE RTOS is FreeRTOS Kernel V10.3.1 with [CMSIS-RTOS v1](https://arm-software.github.io/CMSIS_5/RTOS2/html/index.html)  
+RTOS is FreeRTOS Kernel V10.3.1 with [CMSIS-RTOS v1](https://arm-software.github.io/CMSIS_5/RTOS2/html/index.html)  
 
 * HAL and BSP
   * [GPIO](https://github.com/MarekBykowski/STM32CubeWB-1/tree/master/Projects/P-NUCLEO-WB55.Nucleo/Examples/GPIO/GPIO_EXTI)
